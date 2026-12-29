@@ -1,5 +1,10 @@
 name: "react actions workflow"
-on: push
+on: 
+  push:
+  pull_request: 
+    branches:
+     - main
+     - dev
 jobs:
   first-job:
       runs-on: 	ubuntu-latest
